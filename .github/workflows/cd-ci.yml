@@ -27,7 +27,7 @@ jobs:
           if grep -q "<html" calculadora.html; then
             echo "HTML válido encontrado!"
           else
-            echo "Erro: index.html não contém tag <html>."
+            echo "Erro: calculadora.html não contém tag <html>."
             exit 1
           fi
 
