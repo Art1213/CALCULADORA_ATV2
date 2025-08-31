@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="calculadora.css">
+        <title>Calculadora</title>
+    </head>
+    <body>
+        <pre id="dockerfile-content"></pre>
+        <div class="calculadora">
+            <div class="dis">
+                <input type="text" id="display">
+            <div>
+            <div id="botoes">
+
+                <!-- Primeira linha -->
+
+                <button onclick="limparDisplay()" id="equal-btn4">C</button>
+                <button onclick="deletarCaractere()" id="equal-btn4">&#9003;</button>
+                <button onclick="calculaResultado()" id="equal-btn1">=</button>
+
+                <!-- Segunda linha -->
+
+                <button onclick="adicionarValor('1')" id="equal-btn3">1</button>
+                <button onclick="adicionarValor('2')" id="equal-btn3">2</button>
+                <button onclick="adicionarValor('3')" id="equal-btn3">3</button>
+                <button onclick="adicionarValor('+')" class="buttons">+</button>
+
+                <!-- Terceira linha -->
+
+                <button onclick="adicionarValor('4')" id="equal-btn3">4</button>
+                <button onclick="adicionarValor('5')" id="equal-btn3">5</button>
+                <button onclick="adicionarValor('6')" id="equal-btn3">6</button>
+                <button onclick="adicionarValor('-')" class="buttons">-</button>
+
+                <!-- Quarta linha -->
+
+                <button onclick="adicionarValor('7')" id="equal-btn3">7</button>
+                <button onclick="adicionarValor('8')" id="equal-btn3">8</button>
+                <button onclick="adicionarValor('9')" id="equal-btn3">9</button>
+                <button onclick="adicionarValor('*')" class="buttons">×</button>
+
+                <!-- Quinta linha -->
+
+                <button onclick="adicionarValor('0')" id="equal-btn2">0</button>
+                <button onclick="adicionarValor('.')" id="equal-btn3">,</button>
+                <button onclick="adicionarValor('/')" class="buttons">÷</button>
+
+                <!-- Sexta linha -->
+
+                <button onclick="adicionarParentese1()" class="buttons">()</button>
+
+                <button onclick="raizQuadrada()" class="buttons">√</button>
+                <button onclick="adicionarValor('**2')" class="buttons">^2</button>
+                <button onclick="adicionarValor('**')" class="buttons">^</button>
+                
+                <!-- Sétima linha -->
+
+                <button onclick="fatorialNumero()" class="buttons" style="border-bottom-left-radius: 3px;">!</button>
+                <button onclick="calculaLogBase2()" class="buttons">log2</button>
+                <button onclick="calculaLogBase10()" class="buttons">log10</button>
+                <button onclick="calculaLogBaseN()" class="buttons" style="border-bottom-right-radius: 3px;">logN</button>
+            </div>
+        </div>
+        <script src="calculadora.js"></script>
+    </body>
+</html>

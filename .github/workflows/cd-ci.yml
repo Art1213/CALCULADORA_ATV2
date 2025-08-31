@@ -1,0 +1,40 @@
+name: CI/CD Pipeline para Calculadora
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-latest
+
+    steps:
+      # 1. Checkout do código
+      - name: Checkout do código
+        uses: actions/checkout@v3
+
+      # 2. Instalação de dependências (não há dependências, mas simulamos)
+      - name: Instalação de dependências
+        run: echo "Nenhuma dependência a instalar."
+
+      # 3. Etapa de Testes (checagem simples do HTML)
+      - name: Testar HTML
+        run: |
+          if grep -q "<html" index.html; then
+            echo "HTML válido encontrado!"
+          else
+            echo "Erro: index.html não contém tag <html>."
+            exit 1
+          fi
+
+      # 4. Build (simulado)
+      - name: Build do projeto
+        run: echo "Build concluído para aplicação estática."
+
+      # 5. Deploy (simulado)
+      - name: Deploy simulado
+        run: echo "Deploy concluído com sucesso! (simulação)"
