@@ -24,7 +24,7 @@ jobs:
       # 3. Etapa de Testes (checagem simples do HTML)
       - name: Testar HTML
         run: |
-          if grep -q "<html" index.html; then
+          if grep -q "<html" calculadora.html; then
             echo "HTML válido encontrado!"
           else
             echo "Erro: index.html não contém tag <html>."
